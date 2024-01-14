@@ -1,0 +1,1 @@
+Bem vindo ao wiki do Sistema-para-estacionamento-C# .NET! (diagrama do projeto aqui)![](https://raw.githubusercontent.com/vivikamizono/trilha-net-fundamentos-desafio/main/diagrama_classe_estacionamento.png)
